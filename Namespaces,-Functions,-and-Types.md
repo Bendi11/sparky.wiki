@@ -8,6 +8,20 @@ ns std::io::fs {
 }
 ```
 
+Writing fully qualified names using namespaces can be tiring, so a language construct exists to import a namespace into the current namespace.
+This is the `use` keyword, and will treat the imported namespace as a nested namespace of the current one.
+```rust
+ns std::io::fs {
+    fun print() void
+}
+
+use std::io::fs
+fun main() i32 {
+    fs::print();
+    ret 0;
+}
+```
+
 
 ## Namespaces and name mangling
 Namespaces are the only name mangling that happens in Spark. To avoid any name mangling, for example when writing an interface
