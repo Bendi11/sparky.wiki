@@ -60,3 +60,5 @@ union Either {
 }
 ```
 The size of a union is only as large as the largest member.
+
+[Next Page (Control Flow)](https://github.com/Bendi11/spark/wiki/Control-Flow)
